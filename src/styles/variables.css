@@ -1,0 +1,49 @@
+:root {
+  /* Colors */
+  --bg: #070705;
+  --bg-1: #0d0d0b;
+  --bg-2: #141412;
+  --border: rgba(255, 255, 255, 0.07);
+  --text: #ede9de;
+  --text-2: #857f77;
+  --text-3: #474440;
+  --accent: #c4a25d;
+  --accent-d: rgba(196, 162, 93, 0.12);
+
+  /* Fonts */
+  --font-serif: 'Cormorant Garamond', serif;
+  --font-sans: 'Syne', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  /* Type scale */
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.8125rem;
+  --fs-body: 0.9375rem;
+  --fs-lg: 1.125rem;
+  --fs-xl: clamp(1.25rem, 1.5vw, 1.5rem);
+  --fs-2xl: clamp(1.75rem, 2.5vw, 2.25rem);
+  --fs-3xl: clamp(2.25rem, 4vw, 3.5rem);
+  --fs-display: clamp(4.25rem, 10vw, 9.5rem);
+
+  /* Spacing */
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+  --space-3xl: 4rem;
+  --space-4xl: 6rem;
+  --space-5xl: 8rem;
+
+  /* Layout */
+  --max-width: 1200px;
+  --nav-height: 4rem;
+
+  /* Transitions */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-out-quad: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  --duration-fast: 0.3s;
+  --duration-normal: 0.6s;
+  --duration-slow: 1s;
+}

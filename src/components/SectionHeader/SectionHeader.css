@@ -1,0 +1,25 @@
+.section-header {
+  margin-bottom: var(--space-2xl);
+}
+
+.section-header__number {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  color: var(--text-3);
+  letter-spacing: 0.1em;
+  margin-bottom: var(--space-md);
+}
+
+.section-header__heading {
+  font-family: var(--font-serif);
+  font-size: var(--fs-3xl);
+  font-weight: 400;
+  color: var(--text);
+  line-height: 1.15;
+}
+
+.section-header__heading em {
+  color: var(--accent);
+  font-style: italic;
+}
